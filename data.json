@@ -1,0 +1,79 @@
+[
+  {
+    "id": 1,
+    "name": "AquaPure Water Bottle",
+    "brand": "AquaPure",
+    "material": "Plastic",
+    "capacity_ml": 500,
+    "color": "Blue",
+    "price": 1.5,
+    "in_stock": true,
+    "image_url": "https://example.com/images/aquapure-bottle-blue.jpg"
+  },
+  {
+    "id": 2,
+    "name": "EcoSteel Flask",
+    "brand": "EcoLife",
+    "material": "Stainless Steel",
+    "capacity_ml": 1000,
+    "color": "Silver",
+    "price": 9.99,
+    "in_stock": true,
+    "image_url": "https://example.com/images/ecosteel-flask-silver.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Glass Hydration Bottle",
+    "brand": "HydroClear",
+    "material": "Glass",
+    "capacity_ml": 750,
+    "color": "Transparent",
+    "price": 6.5,
+    "in_stock": false,
+    "image_url": "https://example.com/images/glass-hydration-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Sports Sipper Bottle",
+    "brand": "ActiveGo",
+    "material": "Plastic",
+    "capacity_ml": 800,
+    "color": "Red",
+    "price": 3.25,
+    "in_stock": true,
+    "image_url": "https://example.com/images/sports-sipper-red.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Thermo Flask Pro",
+    "brand": "ThermaCo",
+    "material": "Insulated Steel",
+    "capacity_ml": 1200,
+    "color": "Black",
+    "price": 14.99,
+    "in_stock": true,
+    "image_url": "https://example.com/images/thermo-flask-pro.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Baby Feeding Bottle",
+    "brand": "TinyCare",
+    "material": "BPA-Free Plastic",
+    "capacity_ml": 250,
+    "color": "Pink",
+    "price": 2.0,
+    "in_stock": false,
+    "image_url": "https://example.com/images/baby-feeding-bottle.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Foldable Silicone Bottle",
+    "brand": "TravelEase",
+    "material": "Silicone",
+    "capacity_ml": 600,
+    "color": "Green",
+    "price": 5.75,
+    "in_stock": true,
+    "image_url": "https://example.com/images/foldable-silicone-bottle.jpg"
+  }
+]
